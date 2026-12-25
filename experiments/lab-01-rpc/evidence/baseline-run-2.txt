@@ -1,0 +1,15 @@
+
+--- BASELINE RESULTS ---
+Run ID:        baseline-1798204831314236754
+Warm-up:       20
+Attempted:     500
+Successful:    500
+Failed:        0
+Duration:      199.382418ms
+Throughput:    2507.74 successful req/s
+Average:       396.067µs
+Min:           103.976µs
+p50:           376.527µs
+p95:           582.026µs
+p99:           870.339µs
+Max:           1.134457ms
